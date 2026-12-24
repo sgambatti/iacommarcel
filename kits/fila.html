@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101e20">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="os pedidos da manhã separados por prazo, com uma resposta curta para cada grupo.">
+  <title>Tudo é urgente: a fila do dia do escritório · iacommarcel</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' rx='16' fill='%23101e20'/%3E%3Ctext x='11' y='57' fill='%23cdff65' font-size='51' font-family='Arial' font-weight='bold'%3Eia%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../estilo.css">
+  <link rel="stylesheet" href="kits.css">
+  <script src="kits.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header><div class="wrap nav"><a class="brand" href="../index.html">ia<span>com</span>marcel<i aria-hidden="true"></i></a><nav aria-label="Navegação"><a href="index.html">Todos os kits</a></nav></div></header>
+  <main id="conteudo">
+    <section class="kit-topo"><div class="wrap estreito">
+      <p class="eyebrow">IA na contabilidade</p>
+      <h1>Tudo é urgente: a fila do dia do escritório</h1>
+      <p class="deck">Os pedidos da manhã separados por prazo, com uma resposta curta para cada grupo.</p>
+      <p class="cena"><strong>A cena:</strong> o dia começa com um monte de mensagens, todas urgentes, e a equipe responde por ordem de chegada.</p>
+      <a class="action" href="#kit">Pegar o kit</a>
+    </div></section>
+    <div class="wrap estreito corpo">
+      <section id="kit"><h2>O kit: “Fila do Dia”</h2><p>Copie, troque o que está <mark>[entre colchetes]</mark> pelos dados do seu negócio e cole nas instruções de um projeto do seu chat de IA.</p>
+      <div class="prompt"><div class="prompt-head"><h3>Instruções para colar</h3><span aria-hidden="true">{ }</span></div><pre id="instrucoes">Você organiza os pedidos que chegam ao escritório de contabilidade <mark>[nome do escritório]</mark>.
+
+Quem atende: <mark>[pessoas ou funções]</mark>.
+Horário de atendimento: <mark>[horário]</mark>.
+
+Eu vou colar a data de hoje e um pedido por linha, sem nome de cliente, com o prazo. Devolva:
+1. três grupos: &quot;vence hoje&quot;, &quot;vence esta semana&quot; e &quot;pode esperar&quot;;
+2. dentro de cada grupo, o prazo mais próximo primeiro;
+3. uma resposta curta de WhatsApp para cada grupo, dizendo quando vamos retornar.
+
+Regras:
+- Use só os prazos que eu informar. Se faltar, ponha o pedido em &quot;confirmar&quot; e me pergunte.
+- Pedido com a palavra &quot;urgente&quot; e sem prazo também vai para &quot;confirmar&quot;.
+- Não diga o que acontece se atrasar nem calcule multa. Isso é com a equipe.
+- Se eu colar nome, CPF ou CNPJ por engano, não repita o dado e me avise para apagar.</pre><button class="action copiar" type="button" data-alvo="instrucoes">Copiar</button><span class="status" role="status"></span></div></section>
+      <section><h2>Como montar</h2><ol class="passos"><li>Abra o chat de IA que você já usa e crie um espaço fixo: no ChatGPT, &quot;Novo projeto&quot; e depois as instruções nas configurações do projeto; no Claude, um projeto com instruções; no Gemini pelo computador, &quot;Novo Gem&quot;. O nome do botão pode mudar.</li><li>Dê o nome &quot;Fila do Dia&quot; e cole as instruções. Troque os campos entre colchetes pelos seus.</li><li>Teste com o <a href="#exemplo">exemplo fictício mais abaixo</a>. Se a resposta inventar alguma coisa, corrija a instrução antes de usar.</li><li>No dia a dia, abra esse projeto e cole a data e os pedidos da manhã, um por linha.</li></ol></section>
+      <section><h2>Variações</h2><ul><li><strong>Equipe:</strong> &quot;Agora divida entre duas pessoas, com o que vence hoje primeiro.&quot;</li><li><strong>Curta:</strong> &quot;Agora só a lista do que vence hoje.&quot;</li><li><strong>Fim do dia:</strong> &quot;Agora liste o que ficou para amanhã e a resposta para esses clientes.&quot;</li></ul></section>
+      <section class="confira"><h2>Confira antes de usar</h2><ul><li>Os prazos foram conferidos na fonte oficial por alguém do escritório?</li><li>O que ficou em &quot;confirmar&quot; tem uma pessoa responsável?</li><li>A resposta promete um retorno que a equipe consegue cumprir?</li><li>Nome, CPF, CNPJ, senha e dado fiscal identificado ficaram fora da IA, pela LGPD e pelo sigilo?</li></ul></section>
+      <section id="exemplo"><h2>Exemplo preenchido</h2><p class="aviso">Exemplo fictício.</p><div class="exemplo"><p><strong>Pedidos:</strong> &quot;Hoje é dia 18. Segunda via da guia, vence dia 20. Dúvida sobre contratar alguém, sem prazo. Certidão para um contrato, precisa hoje.&quot;</p><p><strong>Resposta possível:</strong> &quot;Vence hoje: certidão para o contrato. Vence esta semana: segunda via da guia, dia 20. Confirmar: dúvida sobre contratação, para quando? Resposta para o grupo de hoje: Oi! Já estamos com o seu pedido e te retornamos ainda hoje.&quot;</p></div></section>
+      <section><h2>Até onde dá para ir</h2><ol class="passos"><li><strong>Usar hoje:</strong> copie o pedido rápido (logo abaixo) com as mensagens desta manhã.</li><li><strong>Montar uma vez:</strong> monte o kit acima e combine com a equipe um horário para passar a lista, no começo da manhã e depois do almoço.</li><li><strong>Rodar sozinho:</strong> um sistema que lê as mensagens e já monta a fila. Pede uma ferramenta de atendimento ligada ao número, em geral paga, e cuidado com o dado do cliente. O risco é um prazo lido errado passar sem ninguém ver.</li></ol>
+      <div class="prompt"><div class="prompt-head"><h3>Pedido rápido, para usar hoje</h3><span aria-hidden="true">{ }</span></div><pre id="rapido">Separe estes pedidos em três grupos: vence hoje, vence esta semana e pode esperar. Hoje é <mark>[data]</mark>. Dentro de cada grupo, ponha o prazo mais próximo primeiro. Se faltar prazo, marque 'confirmar'. Escreva também uma resposta curta para cada grupo. Pedidos: <mark>[um por linha, sem nome de cliente]</mark></pre><button class="action copiar" type="button" data-alvo="rapido">Copiar</button><span class="status" role="status"></span></div></section>
+      <section class="pergunta"><h2>O que mais chega como urgente no seu escritório?</h2><p>Me responde no direct. A sua resposta ajuda a escolher o próximo kit. Não mande dado de cliente.</p>
+      <p class="botoes"><a class="action" href="https://ig.me/m/iacommarcel">Responder no Instagram</a><a class="action vazado" href="https://wa.me/?text=Tudo%20%C3%A9%20urgente%3A%20a%20fila%20do%20dia%20do%20escrit%C3%B3rio%3A%20https%3A%2F%2Fsgambatti.github.io%2Fiacommarcel%2Fkits%2Ffila.html">Mandar o kit pelo WhatsApp</a></p></section>
+    </div>
+  </main>
+  <footer><div class="wrap nav"><a class="brand" href="../index.html">ia<span>com</span>marcel<i aria-hidden="true"></i></a><span><a href="../privacidade.html">Privacidade</a> · <a href="../termos.html">Termos</a></span></div></footer>
+</body></html>
